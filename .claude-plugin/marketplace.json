@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-sales-strategy",
+  "description": "E-commerce sales strategy skill, in English and Turkish",
+  "owner": { "name": "ahmetutkukoc-sys", "url": "https://github.com/ahmetutkukoc-sys" },
+  "plugins": [
+    {
+      "name": "ecommerce-sales-strategy",
+      "source": "./",
+      "description": "Campaigns, pricing, funnel and store setup, based on consumer psychology and campaign economics (English)"
+    },
+    {
+      "name": "ecommerce-sales-strategy-tr",
+      "source": "./tr",
+      "description": "Tüketici psikolojisi ve kampanya ekonomisine dayalı e-ticaret satış stratejisi (Türkçe)"
+    }
+  ]
+}

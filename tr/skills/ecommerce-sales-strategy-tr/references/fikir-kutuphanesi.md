@@ -35,7 +35,7 @@ Tekrar alınan bir ürün satılıyorsa önce bu mekanikler kurulur, kampanyalar
 ### Bağlılık
 - **Seri ve kilometre taşı:** "14 aydır hiç aksamadı" yazar, 6. ve 12. gönderimde ödül kutusu gelir. İlk damga baştan doludur. Dayanak: Nunes ve Drèze. Tam ürün yerine düşük maliyetli ödül verilir.
 - **Habersiz ilk sipariş sürprizi:** el yazısı not ve numune. Dayanak: karşılıklılık.
-- **Tek dokunuşlu tepki:** teslimattan 2 gün sonra üç seçenekli tepki sorulur. Olumsuz seçilirse değişim ya da destek akışı, olumlu seçilirse yorum ve paylaşım isteği açılır. Dayanak: zirve ve son kuralı.
+- **Tek dokunuşlu tepki:** teslimattan 2 gün sonra üç seçenekli tepki sorulur. Olumsuz seçilirse değişim ya da destek akışı, olumlu seçilirse yorum ve paylaşım isteği açılır. Yorum bağlantısı hangi seçenek seçilirse seçilsin herkese gösterilir; yorumlar süzülmüş olmaz. Dayanak: zirve ve son kuralı.
 
 ### Üretici avantajı
 - **Küçük parti ürün:** 300–500 adetlik parti yalnız sitede satılır, aboneler ya da üyeler önce alır, satış verisine göre kalıcı olur. Dayanak: Shein ve Stanley, gerçek kıtlık.

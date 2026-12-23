@@ -1,5 +1,5 @@
 ---
-name: eticaret-satis-stratejisi
+name: ecommerce-sales-strategy-tr
 description: Tüketici psikolojisi, kampanya ekonomisi, dijital pazarlama ve satış odaklı site kurulumu bilgisiyle herhangi bir e-ticaret ya da hizmet sitesi için strateji üretir, mevcut kampanyaları denetler ve yeni bir siteyi kontrol listesiyle kurdurur. Kampanya fikri, satış artırma, "hangi kampanya fazla / eksik", indirim, kupon, abonelik, puan, paket, çark tasarımı, kampanya takvimi, satış hunisi, reklam ve ölçüm planı, ana sayfa ve ürün sayfası kurgusu, site kurulum ve yayın kontrol listesi ya da Cialdini, Kahneman, Hormozi gibi ilkeleri bir siteye uygulama istendiğinde kullan. Use for any e-commerce or lead-generation growth, promotion, conversion, site build/launch or consumer-psychology question, including Turkish legal guardrails (çekiliş izni, 30 gün en düşük fiyat, önceden işaretli seçenek, İYS, KVKK, mesafeli satış, sahte aciliyet).
 ---
 
@@ -164,4 +164,4 @@ Hüküm verme. Riskli konuyu "hukuk danışmanınızla kontrol edin" diye işare
 - Sonda önceliklerin tablosu ve "önermediklerim" bölümü olsun.
 - Uygulama gerekiyorsa son paragraf, neyin nereye yapılacağını düz sözcüklerle soran bir onay sorusu olsun.
 - Müşteriye gidecek bir belge hazırlanıyorsa ilk satırda kimin için yazıldığını söyle.
-- Yeni öğrenilen genel bir bilgi (kaynak, vaka rakamı, işe yarayan fikir) `references/` dosyalarına eklenir; müşteriye özel olan eklenmez.
+- Yeni ve genel bir bilgi öğrenilirse (kaynak, vaka rakamı, işe yarayan fikir) kullanıcıya bunu kendi kopyasındaki `references/` dosyalarına eklemesini ya da depoya katkı olarak göndermesini öner. Müşteriye özel bilgi asla eklenmez.

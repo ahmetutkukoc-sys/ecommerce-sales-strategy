@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce-sales-strategy",
+  "description": "Sales strategy for online stores and service sites: consumer psychology, campaign economics, funnel and measurement, an idea library, a store setup checklist and legal guardrails for Türkiye.",
+  "version": "1.0.0",
+  "author": { "name": "ahmetutkukoc-sys", "url": "https://github.com/ahmetutkukoc-sys" },
+  "homepage": "https://github.com/ahmetutkukoc-sys/ecommerce-sales-strategy",
+  "repository": "https://github.com/ahmetutkukoc-sys/ecommerce-sales-strategy",
+  "license": "MIT",
+  "keywords": ["ecommerce", "marketing", "conversion", "pricing", "promotions", "consumer-psychology", "checklist"]
+}

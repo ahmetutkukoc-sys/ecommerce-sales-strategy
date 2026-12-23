@@ -1,0 +1,10 @@
+{
+  "name": "ecommerce-sales-strategy-tr",
+  "description": "E-ticaret ve hizmet siteleri için satış stratejisi: tüketici psikolojisi, kampanya ekonomisi, huni ve ölçüm, fikir kütüphanesi, site kurulum listesi ve Türkiye hukuk filtresi.",
+  "version": "1.0.0",
+  "author": { "name": "ahmetutkukoc-sys", "url": "https://github.com/ahmetutkukoc-sys" },
+  "homepage": "https://github.com/ahmetutkukoc-sys/ecommerce-sales-strategy",
+  "repository": "https://github.com/ahmetutkukoc-sys/ecommerce-sales-strategy",
+  "license": "MIT",
+  "keywords": ["e-ticaret", "pazarlama", "kampanya", "tuketici-psikolojisi", "turkce"]
+}

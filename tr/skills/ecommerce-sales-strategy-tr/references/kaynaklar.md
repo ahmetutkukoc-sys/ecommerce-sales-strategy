@@ -49,9 +49,9 @@ Rakamlar Aralık 2026 itibarıyla geçerli. Müşteriye sunmadan önce güncel o
 
 | Model | Örnek ve rakam | Ders |
 |---|---|---|
-| Abonelik ve otomatik tekrar sipariş | **Chewy Autoship:** 2025 mali yılının son çeyreğinde satışların %84'ü, 2,7 milyar doların üzerinde. **Royal Canin Club TR:** her siparişte %10, her 6. sipariş bedava, ücretsiz kargo, 10 gün önce hatırlatma, istenince iptal. **Who Gives A Crap:** kârın %50'si bağış; yurtdışı mağazalarından sonra gelir yıllık 2 kat, müşteri yaşam boyu değeri %20 arttı (Shopify vaka çalışması) | Müşteri her ay yeniden karar vermez; varsayılan seçenek abonelik olur; hedef koymak bırakmayı zorlaştırır |
+| Abonelik ve otomatik tekrar sipariş | **Chewy Autoship:** 2025 mali yılının son çeyreğinde satışların %84'ü, 2,7 milyar doların üzerinde (son bir yılda Autoship kullanmış müşterilerin bütün alışverişleri sayılır). **Royal Canin Club TR:** her siparişte %10, her 6. sipariş bedava, ücretsiz kargo, 10 gün önce hatırlatma, istenince iptal. **Who Gives A Crap:** kârın %50'si bağış; yurtdışı mağazalarından sonra gelir yıllık 2 kat, müşteri yaşam boyu değeri %20 arttı (Shopify vaka çalışması) | Müşteri her ay yeniden karar vermez; varsayılan seçenek abonelik olur; hedef koymak bırakmayı zorlaştırır |
 | Ücretli üyelik | **Hepsiburada Premium:** yaklaşık 3,5 milyon üye (Temmuz 2025); fiyat farkı iadesi, %3 Hepsipara, ücretsiz kargo, faizsiz taksit. **Trendyol Plus:** ayda yaklaşık 75 TL, ayda 10 ücretsiz kargo | Ödenen ücret "parasını çıkarayım" diye müşteriyi bağlar (zihinsel muhasebe). Küçük ölçekte ücretsiz puan sistemi daha doğru |
-| Oyunlaştırma | **Temu:** çark, günlük ödül, arkadaşla alım; AB'de aylık ortalama 93,7 milyon kullanıcı. Avrupa Komisyonu Temmuz 2025'te yasa dışı ürün tespiti yaptı; "stok azalıyor" türü mesajlar eleştiriliyor | Küçük çark ya da puan işe yarar; sahte aciliyet güveni ve yasal riski artırır |
+| Oyunlaştırma | **Temu:** çark, günlük ödül, arkadaşla alım; AB'de aylık ortalama 93,7 milyon kullanıcı. Avrupa Komisyonu Temmuz 2025'te yasa dışı ürünler konusunda ön tespit yaptı; "stok azalıyor" türü mesajlar eleştiriliyor | Küçük çark ya da puan işe yarar; sahte aciliyet güveni ve yasal riski artırır |
 | İçerikle satış | **TikTok Shop ABD:** 2024'te 9 milyar dolar. Satışın %58'i kısa videodan, %32'si mağaza sekmesinden, %10'u canlı yayından; satışın %60'ını içerik üreticileri getirdi | Kısa ürün videosu canlı yayından çok satar |
 | Topluluk ve sınırlı seri | **Stanley Quencher:** satış 2019'da yaklaşık 73 milyon dolardan 2023'te 750 milyon doların üstüne çıktı. Kırılma noktası The Buy Guide blogunun 5.000 adetlik siparişi oldu; sınırlı renkler dakikalar içinde tükendi | Kıtlık, sosyal kanıt ve topluluk birlikte çalışır |
 | Küçük parti deneme | **Shein:** yeni tasarım 100–200 adetle üretilir, satış verisine göre ya büyütülür ya bırakılır; satılmayan stok tek haneli yüzdelerde | Talebi tahmin etme, ölç |
@@ -75,6 +75,6 @@ Rakamlar Aralık 2026 itibarıyla geçerli. Müşteriye sunmadan önce güncel o
 - Temu Avrupa: https://www.euronews.com/2025/09/10/cheap-deals-and-gaming-how-chinas-temu-conquered-europe
 - TikTok Shop ABD: https://technode.global/2025/01/27/momentum-works-tiktok-shop-us-gmv-surpasses-9b-in-2024/
 - Stanley: https://www.cnbc.com/2023/12/23/how-a-40-ounce-cup-turned-stanley-into-a-750-million-a-year-business.html
-- Shein: https://sheingroup.com/wp-content/uploads/2024/11/On-Demand-Fashion.pdf
+- Shein (arşiv kopyası): https://web.archive.org/web/20250120222234/https://www.sheingroup.com/wp-content/uploads/2024/11/On-Demand-Fashion.pdf
 - Amazon Rufus: https://fortune.com/2025/11/02/amazon-rufus-ai-shopping-assistant-chatbot-10-billion-sales-monetization/
 - Getir: https://hurriyetdailynews.com/turkish-grocery-app-getir-exits-us-europe-192940
